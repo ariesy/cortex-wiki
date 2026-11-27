@@ -11,7 +11,7 @@ aliases:
   - OmniRoute context-relay
 category: AI 基础设施 / LLM 路由
 last_updated: 2026-08-11
-updatedAt: 2026-11-20T13:04:09.927Z
+updatedAt: 2026-11-27T13:06:32.916Z
 status: verified
 summary: >
   本机 OmniRoute（v3.8.49）的 combo 是「一组模型 + 策略 + 升级/兜底参数」的路由单元；增强智能的可用手段包括
@@ -21,6 +21,7 @@ summary: >
 sourceIds:
   - source.bridge.workspace-142ea9a2.memory-2026-08-11-0021-e73dd80b
   - source.bridge.workspace-142ea9a2.memory-2026-08-16-1145-07d14764
+  - source.bridge.workspace-142ea9a2.memory-2026-08-17-2333-f4c603e2
 claims:
   - id: claim.entity.omniroute-combo.enhance-intelligence-20260811
     text: OmniRoute v3.8.49 中与"增强模型智能"相关的 combo
@@ -37,44 +38,33 @@ claims:
       - kind: source-code
         sourceId: source.bridge.workspace-142ea9a2.memory-2026-08-11-0021-e73dd80b
         weight: 0.85
-    updatedAt: 2026-08-11T00:21:53.714Z
   - id: claim.entity.omniroute-combo.handoff-threshold-semantics-20260811
     text: 纠正认知：handoffThreshold/handoffModel 不是"回答质量评分"，而是 context-relay
       功能的一部分，评分标准为上游配额消耗百分比。源码 contextHandoff.ts + combo.ts 显示生成 handoff
-      需同时满足：①strategy 为 context-relay（或通用 handoff 开启且发生模型切换）；②provider 命中
-      handoffProviders（默认仅 codex）；③percentUsed ≥ handoffThreshold。配置可通过 PATCH
-      /api/combos/{id} 修改。
-    status: supported
-    confidence: 0.8
-    evidence:
-      - kind: source-code
-        sourceId: source.bridge.workspace-142ea9a2.memory-2026-08-11-0021-e73dd80b
-        weight: 0.85
-    updatedAt: 2026-08-11T00:21:53.714Z
-  - id: claim.omniroute-combo.rename-no-cascade-20260816
-    text: OmniRoute（v3.8.49 对应源码）中重命名 combo 不会级联更新引用：嵌套 combo 的 combo-ref
-      步骤按「名字」匹配（comboStructure.ts 中 combos.find(c => c.name ===
-      step.comboName)），而 PATCH /api/combos/[id] 只执行 updateCombo，源码中不存在
-      renameCombo / updateReferencingCombos 之类函数。因此重命名后，其他 combo 中以 combo-ref
-      引用它的步骤会静默失效（解析不到即跳过该步骤、不报错），必须手动更新引用名；按 comboId 引用的 model-combo-mappings 与
-      routing rules 不受影响。
+      需同时满足：①strategy 为 context-relay（或通用 handoff 开关），且定义了
+      handoffModel；②上游配额消耗达到阈值；③上下文长度超过阈值。combo 配置需同时设置 contextRelay 与
+      handoffModel 才生效。
     status: supported
     confidence: 0.85
     evidence:
       - kind: source-code
-        sourceId: source.bridge.workspace-142ea9a2.memory-2026-08-16-1145-07d14764
+        sourceId: source.bridge.workspace-142ea9a2.memory-2026-08-11-0021-e73dd80b
         weight: 0.85
-  - id: claim.omniroute-combo.rename-runtime-state-20260816
-    text: OmniRoute combo 重命名的附带影响：LKGP（last known good provider）记忆、会话模型粘性等运行时状态以
-      `combo:${combo.name}` 为 key 缓存，重命名后这些状态全部「失忆」，需重新学习，首次请求可能落到次优
-      provider；建议若只想要别名则新建 combo 而非重命名，重命名前先用 /api/combos 检查哪些 combo 的 models
-      里含该名字。
+  - id: claim.entity.omniroute-combo.versioned-model-routing-20260817
+    text: '带版本后缀的模型 ID 无法在 combo 中被路由（案例：`openrouter/deepseek-v4-flash:0731` 在 flash
+      combo 中不可达）。实测基础模型 `ds/deepseek-v4-flash`（provider `ds`，alias
+      `deepseek-v4-flash`）可路由；而 `:0731` 版本标签不被路由系统识别，通过 API 传
+      `openrouter/deepseek-v4-flash:0731` 或 `ds/deepseek-v4-flash` 均报 alias 字段
+      "Invalid input: expected string, received undefined"。combo 使用
+      comboStrategy=fallback、comboConfigMode=guided，路由时按基础模型名匹配、剥离版本后缀。解决方案：改用不带版本后缀的
+      `openrouter/deepseek-v4-flash`，或尝试 `:latest` 别名；未解决前用 fallback
+      策略自动挑选可用模型。'
     status: supported
-    confidence: 0.8
+    confidence: 0.7
     evidence:
-      - kind: source-code
-        sourceId: source.bridge.workspace-142ea9a2.memory-2026-08-16-1145-07d14764
-        weight: 0.8
+      - kind: wiki-source
+        sourceId: source.bridge.workspace-142ea9a2.memory-2026-08-17-2333-f4c603e2
+        weight: 0.7
 ---
 
 # OmniRoute Combo（多模型路由配置）
@@ -113,6 +103,7 @@ OmniRoute（本机 v3.8.49）的 combo = 模型组 + 策略 + 升级/兜底参�
 
 - [Memory Bridge (main): 2026-08-11-0021](../sources/bridge-workspace-142ea9a2-memory-2026-08-11-0021-e73dd80b.md)
 - [Memory Bridge (main): 2026-08-16-1145](../sources/bridge-workspace-142ea9a2-memory-2026-08-16-1145-07d14764.md)
+- [Memory Bridge (main): 2026-08-17-2333](../sources/bridge-workspace-142ea9a2-memory-2026-08-17-2333-f4c603e2.md)
 
 ### Related Pages
 

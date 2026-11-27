@@ -10,10 +10,12 @@ tags:
   - PR
   - 飞书推送
   - tdxx
-updatedAt: 2026-11-13T13:06:27.964Z
+updatedAt: 2026-11-27T13:03:51.821Z
 sourceIds:
   - source.bridge.workspace-142ea9a2.memory-2026-08-06-1252-dd114031
   - source.bridge.workspace-142ea9a2.memory-2026-08-15-0521-3c295beb
+  - source.bridge.workspace-142ea9a2.memory-2026-08-17-1112-105a8711
+  - source.bridge.workspace-142ea9a2.memory-2026-08-18-0018-f1e5fef4
 claims:
   - id: claim.dsa-monitor.branch-push
     text: feature/tdx 分支 9f88df83..284b61c8 已推送到 origin，含本地 8 个提交（场景 1+2
@@ -57,6 +59,35 @@ claims:
     status: supported
     confidence: 0.8
     evidence: []
+  - id: claim.dsa-monitor.screenshots-in-comment-20260817
+    text: "2026-08-17 把评审要求的两张界面截图贴进 PR #2154 评论区（issuecomment-5307543310）：GitHub
+      API 普通 token 无法直传图片（upload/policies/assets 返回 404、gist 拒绝二进制），改为用
+      Cloudflare 新建独立 `pr-screenshots` Pages 项目部署成公开
+      URL（pr-screenshots-9sc.pages.dev），验证返回 200 image/png 后以 markdown
+      图片链接内嵌；同时修正 Cloudflare Images uploadURL 不应再拼文件名的
+      bug。三张截图分别覆盖历史记录区块、点击历史条目后的结果恢复（含策略/市场/候选明细/表单同步）。"
+    status: supported
+    confidence: 0.85
+    evidence:
+      - kind: wiki-source
+        sourceId: source.bridge.workspace-142ea9a2.memory-2026-08-17-1112-105a8711
+        weight: 0.85
+  - id: claim.dsa-monitor.review-blockers-20260818
+    text: "2026-08-18 复核 PR #2154 状态：mergeable=true、mergeable_state=clean，但仍无 review
+      approval，且存在两个高置信度正确性 blocker——OR-COR-6c1e5d27（历史 run 恢复未切换
+      strategy/market 上下文，影响完成横幅与「进一步深度分析」的 selectedStrategy；前端
+      ScreeningRunDetail/history_detail() 已提供字段，缺口在前端接线）与
+      OR-COR-80e5aa42（finishTask() 移除 clearPersistedScreenTask()
+      后任务无法恢复清理）。结论：暂不建议合入，需先消除上述两个 blocker。"
+    status: supported
+    confidence: 0.85
+    evidence:
+      - kind: wiki-source
+        sourceId: source.bridge.workspace-142ea9a2.memory-2026-08-17-1112-105a8711
+        weight: 0.7
+      - kind: wiki-source
+        sourceId: source.bridge.workspace-142ea9a2.memory-2026-08-18-0018-f1e5fef4
+        weight: 0.85
 ---
 
 # daily_stock_analysis PR #2154 / Issue #2153 监控
@@ -104,6 +135,8 @@ claims:
 
 - [Memory Bridge (main): 2026-08-06-1252](../sources/bridge-workspace-142ea9a2-memory-2026-08-06-1252-dd114031.md)
 - [Memory Bridge (main): 2026-08-15-0521](../sources/bridge-workspace-142ea9a2-memory-2026-08-15-0521-3c295beb.md)
+- [Memory Bridge (main): 2026-08-17-1112](../sources/bridge-workspace-142ea9a2-memory-2026-08-17-1112-105a8711.md)
+- [Memory Bridge (main): 2026-08-18-0018](../sources/bridge-workspace-142ea9a2-memory-2026-08-18-0018-f1e5fef4.md)
 
 ### Referenced By
 

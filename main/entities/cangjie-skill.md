@@ -8,17 +8,18 @@ aliases:
   - 仓颉技能
   - RIA-TV++
 sourceIds:
-  - "cangjie-skill-README"
-updatedAt: 2026-07-18T13:18:00.000Z
+  - cangjie-skill-README
+  - source.bridge.workspace-142ea9a2.memory-2026-08-19-1408-5acc1d68
+updatedAt: 2026-11-27T13:02:46.003Z
 relationships:
   - targetId: entity.nuwa-skill
-    targetTitle: "nuwa-skill"
+    targetTitle: nuwa-skill
     kind: related-to
-    weight: 1.0
+    weight: 1
   - targetId: entity.darwin-skill
-    targetTitle: "darwin-skill"
+    targetTitle: darwin-skill
     kind: related-to
-    weight: 1.0
+    weight: 1
 ---
 
 # cangjie-skill
@@ -113,6 +114,10 @@ cangjie-skill/
 
 ## Related
 <!-- openclaw:wiki:related:start -->
+### Sources
+
+- [Memory Bridge (main): 2026-08-19-1408](../sources/bridge-workspace-142ea9a2-memory-2026-08-19-1408-5acc1d68.md)
+
 ### Referenced By
 
 - [SKILL.md frontmatter 与技能注册（product-req-assistant 案例）](skill-frontmatter-registration.md)
