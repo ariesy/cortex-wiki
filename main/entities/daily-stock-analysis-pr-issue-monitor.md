@@ -10,12 +10,13 @@ tags:
   - PR
   - 飞书推送
   - tdxx
-updatedAt: 2026-11-27T13:03:51.821Z
+updatedAt: 2026-12-04T13:02:55.529Z
 sourceIds:
   - source.bridge.workspace-142ea9a2.memory-2026-08-06-1252-dd114031
   - source.bridge.workspace-142ea9a2.memory-2026-08-15-0521-3c295beb
   - source.bridge.workspace-142ea9a2.memory-2026-08-17-1112-105a8711
   - source.bridge.workspace-142ea9a2.memory-2026-08-18-0018-f1e5fef4
+  - source.bridge.workspace-142ea9a2.memory-2026-08-23-0940-1ca9989a
 claims:
   - id: claim.dsa-monitor.branch-push
     text: feature/tdx 分支 9f88df83..284b61c8 已推送到 origin，含本地 8 个提交（场景 1+2
@@ -88,6 +89,18 @@ claims:
       - kind: wiki-source
         sourceId: source.bridge.workspace-142ea9a2.memory-2026-08-18-0018-f1e5fef4
         weight: 0.85
+  - id: claim.dsa-monitor.conflict-resolved-20260823
+    text: "2026-08-23 解决 PR #2154 的 merge conflict：在 /app/daily_stock_analysis 的
+      bugfix/screening-history-restore 分支合入最新 upstream/main（b4770225，含 12
+      个新提交），合并提交 2f30a0b3 已 push 到 origin；实际冲突很小（代码文件无实质冲突，仅 CHANGELOG 追加行重叠，由仓库
+      union 合并策略自动处理）；验证分支不落后 upstream/main，PR 状态从 CONFLICTING 变为 MERGEABLE，剩余
+      BLOCKED 是等 CI/维护者审批而非冲突。"
+    status: supported
+    confidence: 0.85
+    evidence:
+      - kind: wiki-source
+        sourceId: source.bridge.workspace-142ea9a2.memory-2026-08-23-0940-1ca9989a
+        weight: 0.85
 ---
 
 # daily_stock_analysis PR #2154 / Issue #2153 监控
@@ -137,6 +150,7 @@ claims:
 - [Memory Bridge (main): 2026-08-15-0521](../sources/bridge-workspace-142ea9a2-memory-2026-08-15-0521-3c295beb.md)
 - [Memory Bridge (main): 2026-08-17-1112](../sources/bridge-workspace-142ea9a2-memory-2026-08-17-1112-105a8711.md)
 - [Memory Bridge (main): 2026-08-18-0018](../sources/bridge-workspace-142ea9a2-memory-2026-08-18-0018-f1e5fef4.md)
+- [Memory Bridge (main): 2026-08-23-0940](../sources/bridge-workspace-142ea9a2-memory-2026-08-23-0940-1ca9989a.md)
 
 ### Referenced By
 

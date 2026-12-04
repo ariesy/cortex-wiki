@@ -3,14 +3,14 @@ pageType: report
 id: report.relationship-graph
 title: Relationship Graph
 status: active
-updatedAt: 2026-11-13T13:02:55.867Z
+updatedAt: 2026-12-04T13:04:30.728Z
 ---
 
 # Relationship Graph
 
 ## Generated
 <!-- openclaw:wiki:relationship-graph:start -->
-- Structured relationships: 232
+- Structured relationships: 234
 
 - [1398.HK_工商银行](../entities/1398.HK_工商银行.md) -> 中国银行 (peer_comparison, weight 0.80, 四大行同业)
 - [1398.HK_工商银行](../entities/1398.HK_工商银行.md) -> 农业银行 (peer_comparison, weight 0.80, 四大行同业)
@@ -60,6 +60,8 @@ updatedAt: 2026-11-13T13:02:55.867Z
 - [daily-questions定时任务跳过Bug](../entities/daily-questions-cron-skip.md) -> daily-questions-cron-skip (affects, weight 0.80)
 - [darwin-skill](../entities/darwin-skill.md) -> cangjie-skill (related-to, weight 1.00)
 - [darwin-skill](../entities/darwin-skill.md) -> nuwa-skill (related-to, weight 1.00)
+- [FreshRSS AI 工作流（RSS 提取/摘要/综述）](../entities/freshrss-ai-workflow.md) -> FeedFuse (related, weight 0.70)
+- [FreshRSS AI 工作流（RSS 提取/摘要/综述）](../entities/freshrss-ai-workflow.md) -> FreshRSS Docker 部署（端口冲突与扩展持久化） (related, weight 0.70)
 - [Google Custom Search API](../entities/google-custom-search-api.md) -> SearXNG 本地搜索实例 (alternative-to, weight 0.70)
 - [Headroom Context Engine Plugin](../entities/headroom-context-engine.md) -> guardians-eye (discovered-by, weight 0.80, guardians-eye agent performed the headroom root cause analysis)
 - [Headroom Context Engine Plugin](../entities/headroom-context-engine.md) -> Stock Research Engine (affected-by, weight 0.30, Headroom's 2.4s blocking latency impacted all OpenClaw plugin hooks including SRE)
