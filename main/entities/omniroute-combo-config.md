@@ -11,7 +11,7 @@ aliases:
   - OmniRoute context-relay
 category: AI 基础设施 / LLM 路由
 last_updated: 2026-08-22
-updatedAt: 2026-12-04T13:08:37.073Z
+updatedAt: 2026-12-11T13:03:30.825Z
 status: verified
 summary: >
   本机 OmniRoute（v3.8.49）的 combo 是「一组模型 + 策略 + 升级/兜底参数」的路由单元；增强智能的可用手段包括
@@ -25,6 +25,7 @@ sourceIds:
   - source.bridge.workspace-142ea9a2.memory-2026-08-17-2333-f4c603e2
   - source.bridge.workspace-142ea9a2.memory-2026-08-21-1236-9f99259a
   - source.bridge.workspace-142ea9a2.memory-2026-08-22-0019-fc66ddb8
+  - source.bridge.workspace-142ea9a2.memory-2026-09-02-1420-7ccaf552
 claims:
   - id: claim.entity.omniroute-combo.enhance-intelligence-20260811
     text: OmniRoute v3.8.49 中与"增强模型智能"相关的 combo
@@ -52,6 +53,21 @@ claims:
       - kind: conversation
         sourceId: source.bridge.workspace-142ea9a2.memory-2026-08-22-0019-fc66ddb8
         weight: 0.9
+  - id: claim.entity.omniroute-combo.declared-context-mismatch-20260902
+    text: "OmniRoute 对 OpenClaw 宣称 omniroute/flash 与 omniroute/freetier 的
+      contextWindow 均为 1,048,576（1M），但实际压缩失败提示 167k/128k——128k 是 OmniRoute
+      内部路由到的真实后端限制，非声明窗口。配置中声明 contextWindow: 128000 的模型共 7
+      个是最可能的后端候选：nvidia/z-ai/glm5、nvidia/moonshotai/kimi-k2.5（别名
+      nv-glm5/nv-kimik25，maxTokens 仅
+      8192，嫌疑最大）、ollama/qwen3:8b、qwen3-coder:480b-cloud、volcengine-plan/deepsee\
+      k-v3.2、qwen-portal/coder-model 与 vision-model。会话日志 01ddfbef 显示压缩前实际用
+      flash（195 次事件）、13 次 freetier、3 次 mimo-v2.5-free，但未记录最终落到的后端，无法 100% 锁定。"
+    status: supported
+    confidence: 0.8
+    evidence:
+      - kind: wiki-source
+        sourceId: source.bridge.workspace-142ea9a2.memory-2026-09-02-1420-7ccaf552
+        weight: 0.85
 ---
 
 # OmniRoute Combo（多模型路由配置）
@@ -89,8 +105,10 @@ OmniRoute（本机 v3.8.49）的 combo = 模型组 + 策略 + 升级/兜底参�
 - [Memory Bridge (main): 2026-08-17-2333](../sources/bridge-workspace-142ea9a2-memory-2026-08-17-2333-f4c603e2.md)
 - [Memory Bridge (main): 2026-08-21-1236](../sources/bridge-workspace-142ea9a2-memory-2026-08-21-1236-9f99259a.md)
 - [Memory Bridge (main): 2026-08-22-0019](../sources/bridge-workspace-142ea9a2-memory-2026-08-22-0019-fc66ddb8.md)
+- [Memory Bridge (main): 2026-09-02-1420](../sources/bridge-workspace-142ea9a2-memory-2026-09-02-1420-7ccaf552.md)
 
 ### Related Pages
 
+- [OmniRoute 声明 context 窗口与实际后端不符（压缩按 128k 报错）](bug_omniroute-declared-context-mismatch.md)
 - [OpenRouter 免费模型周扫（openrouter-free-model-scan）](openrouter-free-model-scan.md)
 <!-- openclaw:wiki:related:end -->

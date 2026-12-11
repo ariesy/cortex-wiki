@@ -3,18 +3,18 @@ pageType: report
 id: report.provenance-coverage
 title: Provenance Coverage
 status: active
-updatedAt: 2026-12-04T13:08:55.642Z
+updatedAt: 2026-12-11T13:07:39.556Z
 ---
 
 # Provenance Coverage
 
 ## Generated
 <!-- openclaw:wiki:provenance-coverage:start -->
-- Evidence entries: 759
+- Evidence entries: 803
 - Claims missing evidence: 39
 
 ### Evidence Classes
-- wiki-source: 388
+- wiki-source: 432
 - entity-summary: 81
 - report: 59
 - financial-data: 40
@@ -71,6 +71,7 @@ updatedAt: 2026-12-04T13:08:55.642Z
 - source.bridge.workspace-142ea9a2.memory-2026-05-07-pdf-knowledge-base-fix-013ac7a4: 10
 - source.syntheses.factor-etf-comparison-2026-06-25: 10
 - source.bridge.workspace-142ea9a2.memory-2026-05-05-investment-preferences-update-a4119225: 9
+- source.bridge.workspace-142ea9a2.memory-2026-08-28-1359-c7b9f230: 9
 - source.bridge.workspace-142ea9a2.memory-2026-05-07-ima-sync-debug-fix-0a6e63bb: 8
 - source.bridge.workspace-142ea9a2.memory-2026-07-02-1322-d13a3e17: 8
 - source.research.中信证券: 8
@@ -83,7 +84,6 @@ updatedAt: 2026-12-04T13:08:55.642Z
 - /app/ai-berkshire/reports/工商银行/icbc-601398-investment-research-20260908.md: 5
 - /app/ai-berkshire/reports/平安集团/investment-research-2026-08.md: 5
 - /app/TradingAgents/reports/300144.SZ_20260902_031218/complete_report.md: 5
-- policy:国能发科技〔2026〕34号: 5
 
 ### Missing Evidence
 - [daily_incr 双调度器并发冲突（tdx 数据快照损坏）](../entities/daily-incr-dual-scheduler-conflict.md): `claim.daily-incr.symptom`: daily 增量报错表现为 tdxgp `[Errno 2] No such file`、`Size mismatch` 交错写入损坏、tdxfin.zip 多出 2752512 bytes 导致 unzip 失败；后果为股本 records=0、财务 parsed=0。
