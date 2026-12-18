@@ -6,6 +6,8 @@ updatedAt: "2026-07-30"
 sourceIds:
   - source.bridge.workspace-142ea9a2.memory-2026-07-30-0901-250b5701
   - source.bridge.workspace-142ea9a2.memory-2026-07-30-1110-071a8e6c
+  - source.bridge.workspace-142ea9a2.memory-2026-09-07-2359-405a372e
+  - source.bridge.workspace-142ea9a2.memory-2026-09-08-0854-1b927486
 claims:
   - id: claim.research-zhu-kun-com.type
     text: "research.zhu-kun.com 是一个投资研究报告展示网站"
@@ -31,6 +33,23 @@ claims:
       - kind: source
         sourceId: source.bridge.workspace-142ea9a2.memory-2026-07-30-1110-071a8e6c
         note: "使用ob-man技能把research.zhu-kun.com加入监测列表"
+  - id: claim.research-zhu-kun-com.ta-fourmasters-601288
+    text: "2026-09-07 发布站新增《农业银行 601288 - TA × 四大师交叉验证》报告（B+，目标 7.5-8.0，现价 6.81），走完 4 步发布流程并 wrangler pages deploy 线上验证通过。"
+    status: established
+    confidence: 0.9
+    evidence:
+      - kind: source
+        sourceId: source.bridge.workspace-142ea9a2.memory-2026-09-07-2359-405a372e
+        note: "HTTP 200 验证通过；报告页 /第 121920B OG 缩略图/首页卡片三连 curl 实测"
+  - id: claim.research-zhu-kun-com.deploy-wrangler-hang
+    text: "发布站用 `wrangler pages deploy` 部署到 Cloudflare Pages 的 research-publish 项目；曾出现 wrangler 进程挂起 >3 分钟（正常约 2 秒）需要手动清理，线上用 curl 三连（报告页/OG 图/首页卡片）验证。"
+    status: supported
+    confidence: 0.8
+    evidence:
+      - kind: source
+        sourceId: source.bridge.workspace-142ea9a2.memory-2026-09-08-0854-1b927486
+        weight: 0.8
+
 ---
 
 # research.zhu-kun.com
@@ -78,6 +97,8 @@ research.zhu-kun.com 是一个投资研究报告展示网站，用于发布使�
 
 - 2026-07-30: 网站部署完成，发布3份报告
 - 2026-07-30: 添加 UptimeFlare 监控
+- 2026-09-07: 发布《农业银行 601288 - TA × 四大师交叉验证》报告（子目录结构 + 4 步发布流程）
+- 2026-09-08: wrangler pages deploy 挂起排查 + 线上 curl 三连验证
 
 ---
 
@@ -89,4 +110,10 @@ research.zhu-kun.com 是一个投资研究报告展示网站，用于发布使�
 
 - [Memory Bridge (main): 2026-07-30-0901](../sources/bridge-workspace-142ea9a2-memory-2026-07-30-0901-250b5701.md)
 - [Memory Bridge (main): 2026-07-30-1110](../sources/bridge-workspace-142ea9a2-memory-2026-07-30-1110-071a8e6c.md)
+- [Memory Bridge (main): 2026-09-07-2359](../sources/bridge-workspace-142ea9a2-memory-2026-09-07-2359-405a372e.md)
+- [Memory Bridge (main): 2026-09-08-0854](../sources/bridge-workspace-142ea9a2-memory-2026-09-08-0854-1b927486.md)
+
+### Related Pages
+
+- [300144.SZ_宋城演艺](300144.SZ_宋城演艺.md)
 <!-- openclaw:wiki:related:end -->

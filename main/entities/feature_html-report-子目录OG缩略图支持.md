@@ -12,6 +12,7 @@ updatedAt: "2026-09-02T00:32:06.900Z"
 status: resolved
 sourceIds:
   - source.bridge.workspace-142ea9a2.memory-2026-09-02-0032-6cf3dad6
+  - source.bridge.workspace-142ea9a2.memory-2026-09-07-0016-9b4f3eb1
 claims:
   - id: claim.html-report.subdir-scan
     text: "让 html-report 发布流程支持子目录结构：gen_og_thumbnail.js 扫描范围加入子目录 */index.html（排除隐藏目录），缩略图输出到报告同目录并自动 mkdirSync 确保父目录存在。"
@@ -45,6 +46,15 @@ claims:
       - kind: wiki-source
         sourceId: source.bridge.workspace-142ea9a2.memory-2026-09-02-0032-6cf3dad6
         weight: 0.8
+  - id: claim.html-report.publish-4step-evidence
+    text: "HTML 报告发布 4 步流程（存目录→更新首页卡片→OG 缩略图→OG 标签）曾被验证需全部带证据才算完成：仅 Step 1 落盘时不得宣称「完成」。"
+    status: supported
+    confidence: 0.8
+    evidence:
+      - kind: wiki-source
+        sourceId: source.bridge.workspace-142ea9a2.memory-2026-09-07-0016-9b4f3eb1
+        weight: 0.8
+
 ---
 
 # html-report 子目录支持 + OG 缩略图/标签注入改造
@@ -71,4 +81,9 @@ claims:
 ### Sources
 
 - [Memory Bridge (main): 2026-09-02-0032](../sources/bridge-workspace-142ea9a2-memory-2026-09-02-0032-6cf3dad6.md)
+- [Memory Bridge (main): 2026-09-07-0016](../sources/bridge-workspace-142ea9a2-memory-2026-09-07-0016-9b4f3eb1.md)
+
+### Related Pages
+
+- [300144.SZ_宋城演艺](300144.SZ_宋城演艺.md)
 <!-- openclaw:wiki:related:end -->

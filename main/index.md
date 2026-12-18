@@ -3,10 +3,10 @@
 ## Generated
 <!-- openclaw:wiki:index:start -->
 - Render mode: `native`
-- Total pages: 3453
-- Claims: 825
-- Sources: 3115
-- Entities: 291
+- Total pages: 3475
+- Claims: 858
+- Sources: 3130
+- Entities: 298
 - Concepts: 14
 - Syntheses: 23
 - Reports: 10
@@ -603,6 +603,7 @@
 - [Memory Bridge (inbox-zero): dreaming / deep / 2026-11-23](sources/bridge-workspace-inbox-zero-0f8dd911-memory-dreaming-deep-2026-11-23-b6cad8c6.md)
 - [Memory Bridge (inbox-zero): dreaming / deep / 2026-11-30](sources/bridge-workspace-inbox-zero-0f8dd911-memory-dreaming-deep-2026-11-30-2e9cf9f0.md)
 - [Memory Bridge (inbox-zero): dreaming / deep / 2026-12-07](sources/bridge-workspace-inbox-zero-0f8dd911-memory-dreaming-deep-2026-12-07-7f15d5b5.md)
+- [Memory Bridge (inbox-zero): dreaming / deep / 2026-12-14](sources/bridge-workspace-inbox-zero-0f8dd911-memory-dreaming-deep-2026-12-14-9496f745.md)
 - [Memory Bridge (inbox-zero): dreaming / light / 2026-04-18](sources/bridge-workspace-inbox-zero-0f8dd911-memory-dreaming-light-2026-04-18-9cc4db22.md)
 - [Memory Bridge (inbox-zero): dreaming / light / 2026-04-19](sources/bridge-workspace-inbox-zero-0f8dd911-memory-dreaming-light-2026-04-19-183ce577.md)
 - [Memory Bridge (inbox-zero): dreaming / light / 2026-04-20](sources/bridge-workspace-inbox-zero-0f8dd911-memory-dreaming-light-2026-04-20-7f77be3f.md)
@@ -1847,6 +1848,7 @@
 - [Memory Bridge (main): 2026-12-02-0412](sources/bridge-workspace-142ea9a2-memory-2026-12-02-0412-9a1cd69a.md)
 - [Memory Bridge (main): 2026-12-05-0022](sources/bridge-workspace-142ea9a2-memory-2026-12-05-0022-adca3bd6.md)
 - [Memory Bridge (main): 2026-12-11-1244](sources/bridge-workspace-142ea9a2-memory-2026-12-11-1244-cb312ec3.md)
+- [Memory Bridge (main): 2026-12-13-0138](sources/bridge-workspace-142ea9a2-memory-2026-12-13-0138-285ae65b.md)
 - [Memory Bridge (main): cron-rules](sources/bridge-workspace-142ea9a2-memory-cron-rules-a281b182.md)
 - [Memory Bridge (main): dev-workflow](sources/bridge-workspace-142ea9a2-memory-dev-workflow-851674c9.md)
 - [Memory Bridge (main): diary / 2026-03-17](sources/bridge-workspace-142ea9a2-memory-diary-2026-03-17-d6fb5253.md)
@@ -1973,6 +1975,13 @@
 - [Memory Bridge (main): dreaming / deep / 2026-12-09](sources/bridge-workspace-142ea9a2-memory-dreaming-deep-2026-12-09-194aaa5d.md)
 - [Memory Bridge (main): dreaming / deep / 2026-12-10](sources/bridge-workspace-142ea9a2-memory-dreaming-deep-2026-12-10-b45c6af1.md)
 - [Memory Bridge (main): dreaming / deep / 2026-12-11](sources/bridge-workspace-142ea9a2-memory-dreaming-deep-2026-12-11-4009b2c3.md)
+- [Memory Bridge (main): dreaming / deep / 2026-12-12](sources/bridge-workspace-142ea9a2-memory-dreaming-deep-2026-12-12-552e0680.md)
+- [Memory Bridge (main): dreaming / deep / 2026-12-13](sources/bridge-workspace-142ea9a2-memory-dreaming-deep-2026-12-13-4efce436.md)
+- [Memory Bridge (main): dreaming / deep / 2026-12-14](sources/bridge-workspace-142ea9a2-memory-dreaming-deep-2026-12-14-9496f745.md)
+- [Memory Bridge (main): dreaming / deep / 2026-12-15](sources/bridge-workspace-142ea9a2-memory-dreaming-deep-2026-12-15-51b9c3ad.md)
+- [Memory Bridge (main): dreaming / deep / 2026-12-16](sources/bridge-workspace-142ea9a2-memory-dreaming-deep-2026-12-16-99a8e60c.md)
+- [Memory Bridge (main): dreaming / deep / 2026-12-17](sources/bridge-workspace-142ea9a2-memory-dreaming-deep-2026-12-17-b139a330.md)
+- [Memory Bridge (main): dreaming / deep / 2026-12-18](sources/bridge-workspace-142ea9a2-memory-dreaming-deep-2026-12-18-3269668c.md)
 - [Memory Bridge (main): dreaming / light / 2026-07-19](sources/bridge-workspace-142ea9a2-memory-dreaming-light-2026-07-19-f37e0e74.md)
 - [Memory Bridge (main): dreaming / light / 2026-07-20](sources/bridge-workspace-142ea9a2-memory-dreaming-light-2026-07-20-fefe2ca2.md)
 - [Memory Bridge (main): dreaming / light / 2026-07-21](sources/bridge-workspace-142ea9a2-memory-dreaming-light-2026-07-21-729a792a.md)
@@ -2182,6 +2191,7 @@
 - [Memory Bridge (ops-deck): 2026-10-17-1101](sources/bridge-workspace-ops-deck-c969319b-memory-2026-10-17-1101-99eee2d6.md)
 - [Memory Bridge (ops-deck): 2026-10-23-0332](sources/bridge-workspace-ops-deck-c969319b-memory-2026-10-23-0332-8534cded.md)
 - [Memory Bridge (ops-deck): 2026-10-24-1133](sources/bridge-workspace-ops-deck-c969319b-memory-2026-10-24-1133-0857f38b.md)
+- [Memory Bridge (ops-deck): 2026-12-13-0139](sources/bridge-workspace-ops-deck-c969319b-memory-2026-12-13-0139-de49554c.md)
 - [Memory Bridge (ops-deck): dreaming / deep / 2026-08-23](sources/bridge-workspace-ops-deck-c969319b-memory-dreaming-deep-2026-08-23-5ed612e5.md)
 - [Memory Bridge (ops-deck): dreaming / deep / 2026-08-24](sources/bridge-workspace-ops-deck-c969319b-memory-dreaming-deep-2026-08-24-ef583583.md)
 - [Memory Bridge (ops-deck): dreaming / deep / 2026-08-25](sources/bridge-workspace-ops-deck-c969319b-memory-dreaming-deep-2026-08-25-159e4714.md)
@@ -2223,6 +2233,7 @@
 - [Memory Bridge (ops-deck): dreaming / deep / 2026-11-23](sources/bridge-workspace-ops-deck-c969319b-memory-dreaming-deep-2026-11-23-b6cad8c6.md)
 - [Memory Bridge (ops-deck): dreaming / deep / 2026-11-30](sources/bridge-workspace-ops-deck-c969319b-memory-dreaming-deep-2026-11-30-2e9cf9f0.md)
 - [Memory Bridge (ops-deck): dreaming / deep / 2026-12-07](sources/bridge-workspace-ops-deck-c969319b-memory-dreaming-deep-2026-12-07-7f15d5b5.md)
+- [Memory Bridge (ops-deck): dreaming / deep / 2026-12-14](sources/bridge-workspace-ops-deck-c969319b-memory-dreaming-deep-2026-12-14-9496f745.md)
 - [Memory Bridge (ops-deck): dreaming / light / 2026-08-23](sources/bridge-workspace-ops-deck-c969319b-memory-dreaming-light-2026-08-23-5b229128.md)
 - [Memory Bridge (ops-deck): dreaming / light / 2026-08-24](sources/bridge-workspace-ops-deck-c969319b-memory-dreaming-light-2026-08-24-d64a75ec.md)
 - [Memory Bridge (ops-deck): dreaming / light / 2026-08-25](sources/bridge-workspace-ops-deck-c969319b-memory-dreaming-light-2026-08-25-bf5fadb5.md)
@@ -2419,6 +2430,7 @@
 - [Memory Bridge (sillytavern): dreaming / deep / 2026-11-23](sources/bridge-workspace-sillytavern-9f760fe2-memory-dreaming-deep-2026-11-23-b6cad8c6.md)
 - [Memory Bridge (sillytavern): dreaming / deep / 2026-11-30](sources/bridge-workspace-sillytavern-9f760fe2-memory-dreaming-deep-2026-11-30-2e9cf9f0.md)
 - [Memory Bridge (sillytavern): dreaming / deep / 2026-12-07](sources/bridge-workspace-sillytavern-9f760fe2-memory-dreaming-deep-2026-12-07-7f15d5b5.md)
+- [Memory Bridge (sillytavern): dreaming / deep / 2026-12-14](sources/bridge-workspace-sillytavern-9f760fe2-memory-dreaming-deep-2026-12-14-9496f745.md)
 - [Memory Bridge (sillytavern): dreaming / light / 2026-05-17](sources/bridge-workspace-sillytavern-9f760fe2-memory-dreaming-light-2026-05-17-4f2fe13c.md)
 - [Memory Bridge (sillytavern): dreaming / light / 2026-05-18](sources/bridge-workspace-sillytavern-9f760fe2-memory-dreaming-light-2026-05-18-7555ef60.md)
 - [Memory Bridge (sillytavern): dreaming / light / 2026-05-19](sources/bridge-workspace-sillytavern-9f760fe2-memory-dreaming-light-2026-05-19-9f9298ce.md)
@@ -2708,6 +2720,7 @@
 - [Memory Bridge (symptom-triage): 2026-11-13-0300](sources/bridge-workspace-symptom-triage-1949a7e2-memory-2026-11-13-0300-3535c8d9.md)
 - [Memory Bridge (symptom-triage): 2026-11-25-0002](sources/bridge-workspace-symptom-triage-1949a7e2-memory-2026-11-25-0002-e0f5b879.md)
 - [Memory Bridge (symptom-triage): 2026-11-28-0046](sources/bridge-workspace-symptom-triage-1949a7e2-memory-2026-11-28-0046-0393b121.md)
+- [Memory Bridge (symptom-triage): 2026-12-15-0429](sources/bridge-workspace-symptom-triage-1949a7e2-memory-2026-12-15-0429-c2a919a0.md)
 - [Memory Bridge (symptom-triage): dreaming / deep / 2026-05-10](sources/bridge-workspace-symptom-triage-1949a7e2-memory-dreaming-deep-2026-05-10-10517361.md)
 - [Memory Bridge (symptom-triage): dreaming / deep / 2026-05-11](sources/bridge-workspace-symptom-triage-1949a7e2-memory-dreaming-deep-2026-05-11-eea5e8a7.md)
 - [Memory Bridge (symptom-triage): dreaming / deep / 2026-05-12](sources/bridge-workspace-symptom-triage-1949a7e2-memory-dreaming-deep-2026-05-12-bfc36302.md)
@@ -2854,6 +2867,8 @@
 - [Memory Bridge (symptom-triage): dreaming / deep / 2026-11-29](sources/bridge-workspace-symptom-triage-1949a7e2-memory-dreaming-deep-2026-11-29-037eeb37.md)
 - [Memory Bridge (symptom-triage): dreaming / deep / 2026-11-30](sources/bridge-workspace-symptom-triage-1949a7e2-memory-dreaming-deep-2026-11-30-2e9cf9f0.md)
 - [Memory Bridge (symptom-triage): dreaming / deep / 2026-12-07](sources/bridge-workspace-symptom-triage-1949a7e2-memory-dreaming-deep-2026-12-07-7f15d5b5.md)
+- [Memory Bridge (symptom-triage): dreaming / deep / 2026-12-14](sources/bridge-workspace-symptom-triage-1949a7e2-memory-dreaming-deep-2026-12-14-9496f745.md)
+- [Memory Bridge (symptom-triage): dreaming / deep / 2026-12-16](sources/bridge-workspace-symptom-triage-1949a7e2-memory-dreaming-deep-2026-12-16-99a8e60c.md)
 - [Memory Bridge (symptom-triage): dreaming / light / 2026-05-10](sources/bridge-workspace-symptom-triage-1949a7e2-memory-dreaming-light-2026-05-10-0af5f541.md)
 - [Memory Bridge (symptom-triage): dreaming / light / 2026-05-11](sources/bridge-workspace-symptom-triage-1949a7e2-memory-dreaming-light-2026-05-11-05603cec.md)
 - [Memory Bridge (symptom-triage): dreaming / light / 2026-05-12](sources/bridge-workspace-symptom-triage-1949a7e2-memory-dreaming-light-2026-05-12-0f7c332b.md)
@@ -3161,6 +3176,7 @@
 - [Claude Science](entities/claude-science.md)
 - [Claude Sonnet 5](entities/claude-sonnet-5.md)
 - [Clawflows 工作流引擎](entities/clawflows.md)
+- [cleanup-old-kernels.sh 数据源误判 Bug（/boot vmlinuz vs dpkg 状态）](entities/bug_cleanup-old-kernels-dpkg-datasource.md)
 - [ClickHouse 可观测性应用](entities/clickhouse-obs.md)
 - [Cloudflare Serverless Registry Docker 镜像加速](entities/Cloudflare-Serverless-Registry-Docker-Mirror.md)
 - [Cloudflare Workers](entities/Cloudflare-Workers.md)
@@ -3237,19 +3253,23 @@
 - [OmniRoute 失效 Provider 处理（disable 而非删除）](entities/concept_omniroute-provider-cleanup.md)
 - [OmniRoute 空内容误判 502（忽略 stop_reason=max_tokens）](entities/bug_omniroute-empty-content-stop-reason.md)
 - [open-design](entities/open-design.md)
+- [OpenClaw 2026.9.1 → 2026.9.4 升级调研（建议暂缓）](entities/concept_openclaw-upgrade-2026-9-4.md)
 - [OpenClaw blockStreamingDefault 配置（飞书流式输出）](entities/blockStreamingDefault-config.md)
 - [OpenClaw sharp 依赖缺失导致图片无法查看](entities/openclaw-sharp-dependency.md)
+- [OpenClaw TTS 作用域：账号级 + 全局，无 per-chat（群聊）粒度](entities/concept_openclaw-tts-per-chat-scope.md)
 - [OpenClaw v2026.4.26 版本](entities/openclaw-v2026-4-26.md)
 - [OpenClaw 多 Agent 路由（bindings）配置](entities/openclaw-agent-routing.md)
 - [OpenClaw 系统 Prompt 构成与精简策略](entities/openclaw-system-prompt-精简.md)
 - [OpenCode Web UI / serve 部署与扩展](entities/opencode-web-ui.md)
 - [OpenCode 权限规则顺序 Bug（reports 写入被 auto-reject）](entities/opencode-permission-rule-order-bug.md)
 - [openhuman](entities/openhuman.md)
+- [OpenMAIC（THU-MAIC）— 清华开源多智能体交互课堂](entities/project_openmaic.md)
 - [openmetadata-lineage-reporting](entities/openmetadata-lineage-reporting.md)
 - [OpenRouter 免费模型周扫（openrouter-free-model-scan）](entities/openrouter-free-model-scan.md)
 - [payslip任务crontab路径错误](entities/payslip-crontab-path.md)
 - [PDD Holdings (拼多多)](entities/PDD-Holdings-拼多多.md)
 - [PikaPods](entities/PikaPods.md)
+- [ponytail — 纯 prompt 的「减产」编程工具（审计已通过）](entities/project_ponytail-prompt-tool-audit.md)
 - [ppt-master-adapter](entities/ppt-master-adapter.md)
 - [pptx 技能（内置）vs powerpoint-pptx（ClawHub）辨析](entities/pptx-skill-vs-clawhub.md)
 - [pytest 报 scripts.* 导入失败：site-packages 同名常规包遮蔽项目命名空间包](entities/pytest-scripts-命名空间包被遮蔽-bug.md)
@@ -3289,6 +3309,7 @@
 - [WorkBuddy（腾讯 AI 工作台）与自动签到可行性](entities/concept_workbuddy-ai-workbench.md)
 - [workspace skills 与 external skills 双目录发现机制](entities/skills-dual-directory-discovery.md)
 - [XFCE 会话冲突导致 xrdp 登录后立刻断开](entities/xfce-xrdp-session-conflict.md)
+- [Xiaomi MiMo 桌面端用户问卷回答（项目描述拟定）](entities/concept_mimo-desktop-问卷调查回答.md)
 - [xrdp 幽灵会话（孤儿会话进程）](entities/xrdp-ghost-session.md)
 - [Zeabur](entities/Zeabur.md)
 - [ZeroTier](entities/zerotier.md)
@@ -3394,6 +3415,7 @@
 - [科创50ETF (588080.SS)](entities/588080.SS_科创50ETF.md)
 - [红利ETF (515080.SS)](entities/红利ETF.md)
 - [红利低波100指数 (930955.SH)](entities/红利低波100.md)
+- [纯 Markdown 图表 Skill 生态（Mermaid 系为主，2026-09）](entities/concept_markdown-diagram-skills.md)
 - [紫金矿业 (02899.HK / 601899.SS)](entities/紫金矿业.md)
 - [绿的谐波 688017](entities/688017.SH_绿的谐波.md)
 - [美团-W (03690.HK)](entities/03690.HK_美团-W.md)

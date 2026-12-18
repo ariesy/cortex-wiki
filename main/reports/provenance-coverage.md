@@ -3,26 +3,26 @@ pageType: report
 id: report.provenance-coverage
 title: Provenance Coverage
 status: active
-updatedAt: 2026-12-11T13:07:39.556Z
+updatedAt: 2026-12-18T13:07:11.599Z
 ---
 
 # Provenance Coverage
 
 ## Generated
 <!-- openclaw:wiki:provenance-coverage:start -->
-- Evidence entries: 803
+- Evidence entries: 836
 - Claims missing evidence: 39
 
 ### Evidence Classes
-- wiki-source: 432
+- wiki-source: 463
 - entity-summary: 81
 - report: 59
 - financial-data: 40
 - research-report: 21
 - memory-bridge: 19
 - web: 16
+- source: 14
 - analysis: 13
-- source: 12
 - synthesis-summary: 12
 - memory: 10
 - financial_data: 8
