@@ -116,4 +116,5 @@ research.zhu-kun.com 是一个投资研究报告展示网站，用于发布使�
 ### Related Pages
 
 - [300144.SZ_宋城演艺](300144.SZ_宋城演艺.md)
+- [ACP（Agent Communication Protocol）— OpenClaw 里把任务派给外部 CLI 编码代理的接口层](concept_acp-agent-communication-protocol.md)
 <!-- openclaw:wiki:related:end -->

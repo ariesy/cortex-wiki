@@ -72,4 +72,8 @@ claims:
 
 - [Memory Bridge (main): 2026-08-15-1140](../sources/bridge-workspace-142ea9a2-memory-2026-08-15-1140-d8c05884.md)
 - [Memory Bridge (main): 2026-08-15-2357](../sources/bridge-workspace-142ea9a2-memory-2026-08-15-2357-7813cab4.md)
+
+### Referenced By
+
+- [ACP（Agent Communication Protocol）— OpenClaw 里把任务派给外部 CLI 编码代理的接口层](concept_acp-agent-communication-protocol.md)
 <!-- openclaw:wiki:related:end -->

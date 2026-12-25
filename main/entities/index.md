@@ -18,6 +18,7 @@
 - [512690.SH 鹏华中证酒ETF](512690.SH_鹏华中证酒ETF.md)
 - [600900.SS 长江电力](600900.SS_长江电力.md)
 - [914.HK_海螺水泥](914.HK_海螺水泥.md)
+- [ACP（Agent Communication Protocol）— OpenClaw 里把任务派给外部 CLI 编码代理的接口层](concept_acp-agent-communication-protocol.md)
 - [AI News Phase 2](ai-news-phase2.md)
 - [AI 辅助系统架构设计：工具栈与能力边界（2026-08）](concept_ai-架构设计工具栈.md)
 - [ai-berkshire](ai-berkshire-价值投资研究框架.md)

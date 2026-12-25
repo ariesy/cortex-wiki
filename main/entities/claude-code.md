@@ -23,6 +23,7 @@ Anthropic 开发的 Coding Agent，是"干净世界" Agent 的典型代表。被
 <!-- openclaw:wiki:related:start -->
 ### Referenced By
 
+- [ACP（Agent Communication Protocol）— OpenClaw 里把任务派给外部 CLI 编码代理的接口层](concept_acp-agent-communication-protocol.md)
 - [Kimi K2（Moonshot AI）](kimi-k2.md)
 
 ### Related Pages
